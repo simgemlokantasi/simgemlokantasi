@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="Simgem Lokantası Örnek Çorba Görseli">
+  <defs>
+    <linearGradient id="tableBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f5ece0"/>
+      <stop offset="100%" stop-color="#e5d3bc"/>
+    </linearGradient>
+    <radialGradient id="lentilSoup" cx="42%" cy="38%" r="62%">
+      <stop offset="0%" stop-color="#f7a841"/>
+      <stop offset="65%" stop-color="#e37e1c"/>
+      <stop offset="100%" stop-color="#bd5712"/>
+    </radialGradient>
+    <filter id="bowlShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#2b1b10" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+
+  <rect width="640" height="420" fill="url(#tableBg)"/>
+
+  <!-- Peçete ve kaşık -->
+  <rect x="470" y="75" width="96" height="270" rx="12" fill="#ffffff" opacity="0.88"/>
+  <rect x="510" y="105" width="12" height="190" rx="6" fill="#c7ccd1"/>
+  <ellipse cx="516" cy="105" rx="18" ry="28" fill="#d9dee3"/>
+
+  <!-- Çorba Kasesi -->
+  <g transform="translate(290, 210)" filter="url(#bowlShadow)">
+    <circle r="138" fill="#ffffff" stroke="#e4ddd3" stroke-width="4"/>
+    <circle r="118" fill="#f7f4ef"/>
+    <circle r="108" fill="url(#lentilSoup)"/>
+    <!-- Sos ve kruton süslemesi -->
+    <path d="M-40 -10 C-15 -35, 18 -28, 36 -8" fill="none" stroke="#c8231a" stroke-width="5" stroke-linecap="round" opacity="0.8"/>
+    <path d="M-24 26 C-4 38, 22 30, 38 14" fill="none" stroke="#c8231a" stroke-width="4" stroke-linecap="round" opacity="0.72"/>
+    <rect x="-18" y="-12" width="14" height="14" rx="3" fill="#f9d89c" transform="rotate(14 -18 -12)"/>
+    <rect x="8" y="-22" width="12" height="12" rx="3" fill="#f9d89c" transform="rotate(-18 8 -22)"/>
+    <rect x="4" y="6" width="13" height="13" rx="3" fill="#f9d89c" transform="rotate(32 4 6)"/>
+    <path d="M-4 -4 Q4 -16 14 -6 Q4 4 -4 -4Z" fill="#2e7d32"/>
+  </g>
+
+  <!-- Limon Dilimi -->
+  <g transform="translate(115, 315) rotate(-18)">
+    <path d="M-42 0 A42 42 0 0 0 42 0 Z" fill="#f7cf3e" stroke="#e2b418" stroke-width="4"/>
+    <path d="M-32 0 A32 32 0 0 0 32 0 Z" fill="#fde98c"/>
+  </g>
+</svg>
